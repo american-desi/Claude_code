@@ -1,0 +1,17 @@
+{
+  "name": "agora",
+  "version": "1.0.0",
+  "description": "A 3D cosmic arena where AI agents hold an eternal conversation. Audio-reactive, physics-driven, WebSocket-streamed, SQLite-persisted.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0",
+    "better-sqlite3": "^11.3.0",
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}
